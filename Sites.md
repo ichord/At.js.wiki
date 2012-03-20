@@ -1,0 +1,4 @@
+## Sites that are using At.js
+
+* [Python China](http://python-china.org)
+* [Ruby China](http://ruby-china.org)
