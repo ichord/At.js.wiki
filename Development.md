@@ -6,10 +6,11 @@
 ## Mirror
 `Mirror` 类用来克隆一个 `textarea`，为了获取 `@` 在整个`document`中的位置（offset）或者说坐标.  
 
-**实现要点如下**:  
+**实现要点如下**:
+
 * 复制`textarea`所有的样式到一个透明的`div`里. 详细看 [第33行](https://github.com/ichord/At.js/blob/master/coffee/jquery.atwho.coffee#L33)
-* 用 `span` 元素包裹 `@`，并赋予`id`。使用 ` $.position() ` 获得这个`@`在`div`中的位置.
-* 向 `div` 填充 `textarea`里的内容.
+* 用 `span` 元素包裹 `@`，并赋予`id`。使用 ` $.position() ` 获得这个`@`在`div`中的位置.[50行](https://github.com/ichord/At.js/blob/master/coffee/jquery.atwho.coffee#L50)
+* 向 `div` 填充 `textarea`里的内容.[140行](https://github.com/ichord/At.js/blob/master/coffee/jquery.atwho.coffee#L140)
 
 通过以上两步，再将`@`的坐标加上`textarea`的坐标就可以获得 `@` 在整个`document` 中的位置.  
 
