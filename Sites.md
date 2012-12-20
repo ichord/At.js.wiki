@@ -4,3 +4,4 @@
 * [Ruby China](http://ruby-china.org)
 * [Codinn](http://codinn.com)
 * [GitLab](https://github.com/gitlabhq/gitlabhq)
+* [OSChina.NET](http://www.oschina.net)
