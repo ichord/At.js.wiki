@@ -5,3 +5,4 @@
 * [Codinn](http://codinn.com)
 * [GitLab](https://github.com/gitlabhq/gitlabhq)
 * [OSChina.NET](http://www.oschina.net)
+* [Pragmatic.ly](https://pragmatic.ly)
