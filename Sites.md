@@ -6,3 +6,4 @@
 * [GitLab](https://github.com/gitlabhq/gitlabhq)
 * [OSChina.NET](http://www.oschina.net)
 * [Pragmatic.ly](https://pragmatic.ly)
+* [TeamToy](http://teamtoy.net) - since reversion 904
