@@ -7,3 +7,4 @@
 * [OSChina.NET](http://www.oschina.net)
 * [Pragmatic.ly](https://pragmatic.ly)
 * [TeamToy](http://teamtoy.net) - since reversion 904
+* [合拍网](http://hepaimusic.com)
