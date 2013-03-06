@@ -10,3 +10,4 @@
 * [合拍网](http://hepaimusic.com)
 * [Kandan](https://github.com/kandanapp/kandan/)
 * [下厨房](http://www.xiachufang.com)
+* [Kindling for Campfire](https://chrome.google.com/webstore/detail/kindling-for-campfire/abnakpmgckdkcpgbcejajjbllagggcif)
