@@ -61,3 +61,33 @@ $('.atwho-inputor').atwho({
     display_timeout: 300
 });
 ```
+
+## Examples
+
+### Custom Template
+
+You can customize what will show in popup's item , such as user’s avatar.
+
+A valid template should meet the following requirements:
+
+* It’s a `li` HTML element
+* It has the `data-value` attribute, whose value will be inserted into the inputor if the item is selected.
+
+```html
+<li data-value='${word}'>anything here</li>
+```
+
+You put any HTML element into the template such as `img`. It just a HTML element.
+
+```javascript
+var emojis = ["smile", "iphone", "girl", "smiley", "heart", "kiss", "copyright", "coffee"];
+var emojis_list = $.map(emojis, function(value, i) {
+  return {'id':i, 'key':value+":", 'name':value};
+});
+//http://a248.e.akamai.net/assets.github.com/images/icons/emoji/8.png
+$(".container textarea").atwho({
+  at: ':'
+  tpl: "<li data-value='${key}'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
+  data: emojis_list
+});
+```
