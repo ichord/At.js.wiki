@@ -141,3 +141,26 @@ When you set data as URL string, At.js will launch Ajax request to the server to
     });
 ```
 
+### Custom Query matcher
+
+If you want to support `unicode characters`, you can customize the Query matcher.
+
+The `matcher` callback look like this:
+
+```javascript
+$('#inputor').atwho({
+        at: "@", 
+        callbacks: {
+            matcher: function(flag, subtext) {
+                var match, matched, regexp;
+                regexp = new XRegExp('(\\s+|^)' + flag + '(\\p{L}+)$', 'gi');
+                match = regexp.exec(subtext);
+                // ... get matched result
+                return matched;
+            }
+            //, ... others callbacks
+        }
+    });
+```
+
+You can read [issues 30](https://github.com/ichord/At.js/issues/30) for more details.
