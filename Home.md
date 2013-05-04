@@ -128,3 +128,16 @@ $(".container textarea")
     data: emojis_list
   });
 ```
+
+### Load remote data
+
+When you set data as URL string, At.js will launch Ajax request to the server to get the JSON data
+
+```javascript
+   $('textarea').atwho({
+        at: "@", 
+        data: "http://www.atjs.com/users.json",
+        limit: 7
+    });
+```
+
