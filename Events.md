@@ -1,0 +1,29 @@
+All At.js events are normal jQuery events. You can bind them in the jQuery way:
+
+```javascript
+  $inputor.on("matched.atwho", function(event, flag, query) {
+    console.log(event, "matched " + flag + " and the result is " + query)
+  }
+```
+
+### matched.atwho
+Triggered after match a word.
+It would receive these arguments:
+
+* **event** - *jQuery Event* : Just a jQuery Event|
+* **flag**  - *String* : the `at` char
+* **query** - *String* : Query String
+
+### choose.atwho
+Triggered after user choose a popup item in any way.
+It would receive these arguments:
+* **event** -	*jQueryEvent* :	Just a jQuery Event.
+* **$li** -	*jQuery Object* :	List Item which have been chosen
+
+### reposition.atwho
+
+Triggered after reposition popup .
+It would receive these arguments:
+
+* **event** -	*jQueryEvent*:	Just a jQuery Event.
+* **offset** - 	*Hash* :	 Offset after reposition.Used to .offset jQuery method, the structure looks like it: `{left:x, top: y}`
