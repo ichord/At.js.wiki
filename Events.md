@@ -14,7 +14,7 @@ It would receive these arguments:
 * **flag**  - *String* : the `at` char
 * **query** - *String* : Query String
 
-### choose.atwho
+### inserted.atwho
 Triggered after user choose a popup item in any way.
 It would receive these arguments:
 * **event** -	*jQueryEvent* :	Just a jQuery Event.
