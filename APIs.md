@@ -1,12 +1,11 @@
-
 ## init
 The default API to init this plugin.
 
-### Parameter
+#### Parameter
 
 * **options** - [Object] - Settings for At.js
 
-### Example
+#### Example
 
 ```javascript
 $('.input').atwho({at: "@", data: []});
@@ -18,11 +17,11 @@ $('.input').atwho('init', {at: "@", data: []});
 You can invoke this method to load `data` when `data` is empty.  
 It wouldn't reload data if they are already exists.
 
-### Parameter
+#### Parameter
 * **flag** - [String] - the `at` char
 * **data** - [Array] - data to storage 
 
-### Example
+#### Example
 
 ```javascript
 $inputor.atwho('load', '@', [{name: 'one'}, {nick: 'two'}]);
@@ -31,10 +30,10 @@ $inputor.atwho('load', '@', [{name: 'one'}, {nick: 'two'}]);
 ## run
 Run it!
 
-### Parameter
+#### Parameter
 *empty*
 
-### Example
+#### Example
 
 ```javascript
 $.getJSON(url, params, function(data) {
