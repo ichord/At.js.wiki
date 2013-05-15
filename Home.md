@@ -5,3 +5,4 @@
 * [Examples](https://github.com/ichord/At.js/wiki/Base-Document#examples)
 * [Callbacks](https://github.com/ichord/At.js/wiki/Callbacks)
 * [Events](https://github.com/ichord/At.js/wiki/Events)
+* [APIs](https://github.com/ichord/At.js/wiki/APIs)
