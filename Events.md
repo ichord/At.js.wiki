@@ -2,8 +2,8 @@ All At.js events are normal jQuery events. You can bind them in the jQuery way:
 
 ```javascript
   $inputor.on("matched.atwho", function(event, flag, query) {
-    console.log(event, "matched " + flag + " and the result is " + query)
-  }
+    console.log(event, "matched " + flag + " and the result is " + query);
+  });
 ```
 
 ### matched.atwho
