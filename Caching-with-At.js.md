@@ -3,10 +3,9 @@ Here is an example how I implement caching with this plugin. Hope its useful for
 ```javascript
     var cachequeryMentions = [], itemsMentions,
     searchmentions = $('textarea').atwho("@", {
-        data: "/getmentions",
         callbacks: {
-                remote_filter: function (params, url, render_view) {
-                    var thisVal = params.q,
+                remote_filter: function (query, render_view) {
+                    var thisVal = query,
                     self = $(this);
                     if( !self.data('active') && thisVal.length >= 2 ){
                         self.data('active', true);                            
@@ -18,7 +17,7 @@ Here is an example how I implement caching with this plugin. Hope its useful for
                             if (self.xhr) {
                                 self.xhr.abort();
                             }
-                            self.xhr = $.getJSON(url,{
+                            self.xhr = $.getJSON("/getmentions",{
                                 term: thisVal
                             }, function(data) {
                                 cachequeryMentions[thisVal] = data
