@@ -6,3 +6,7 @@
 * [Callbacks](https://github.com/ichord/At.js/wiki/Callbacks)
 * [Events](https://github.com/ichord/At.js/wiki/Events)
 * [APIs](https://github.com/ichord/At.js/wiki/APIs)
+
+### More examples
+
+* [How to use remote_filter](https://github.com/ichord/At.js/wiki/How-to-use-remote_filter)
