@@ -13,3 +13,4 @@
 * [Kindling for Campfire](https://chrome.google.com/webstore/detail/kindling-for-campfire/abnakpmgckdkcpgbcejajjbllagggcif)
 * [爱喵网](http://www.imior.com)
 * [Breeze](http://breeze.pm)
+* [好奇猫](http://haoqicat.com)
