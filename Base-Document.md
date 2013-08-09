@@ -145,7 +145,8 @@ When you set data as URL string, At.js will launch Ajax request to the server to
 
 If you want to support `unicode characters`, you can customize the Query matcher.
 
-The `matcher` callback look like this:
+The `matcher` callback look like this:  
+BTW: You should check `Callbacks` settings for [more details](https://github.com/ichord/At.js/wiki/Callbacks)
 
 ```javascript
 $('#inputor').atwho({
