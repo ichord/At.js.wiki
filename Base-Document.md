@@ -30,11 +30,16 @@ $('.atwho-inputor').atwho({
      */
     data: null,
     /*
-         DEFAULT_TPL = "<li data-value='${name}'>${name}</li>";
          would eval it and assign value of the key contained by `${}`
          key-value ( {'name': "one"} ) is an item in `data` Array.
     */
-    tpl: DEFAULT_TPL,
+    tpl: "<li data-value='${atwho-at}${name}'>${name}</li>",
+    /*
+         It's for `contenEditable` mode only. will be eval and insert in the inputor.
+         `atwho-data-value` is the value of `data-value` of `li` element, and it is just some `default value hook`.
+         You change it into any thing you want.
+    */
+    insert_tpl: "<span>${atwho-data-value}</span>"
     /*
         There are serval data processers can be override in here such as `filter`
         we will cover it later.
@@ -54,10 +59,9 @@ $('.atwho-inputor').atwho({
     */
     max_len: 20,
     /*
-        display `at` or not.
-        if it is set to false. `at` would not be inserted into inputor.
+        if `yes`, At.js will match the query with a space before the `at`.
     */
-    display_flag: true,
+    start_with_space: yes
     display_timeout: 300
 });
 ```
