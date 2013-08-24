@@ -78,7 +78,7 @@ A valid template should meet the following requirements:
 * It has the `data-value` attribute, whose value will be inserted into the inputor if the item is selected.
 
 ```html
-<li data-value='${word}'>anything here</li>
+<li data-value='${atwho-at}${word}'>anything here</li>
 ```
 
 You put any HTML element into the template such as `img`. It just a HTML element.
@@ -86,12 +86,12 @@ You put any HTML element into the template such as `img`. It just a HTML element
 ```javascript
 var emojis = ["smile", "iphone", "girl", "smiley", "heart", "kiss", "copyright", "coffee"];
 var emojis_list = $.map(emojis, function(value, i) {
-  return {'id':i, 'key':value+":", 'name':value};
+  return {'id':i, 'name':value};
 });
 //http://a248.e.akamai.net/assets.github.com/images/icons/emoji/8.png
 $(".container textarea").atwho({
   at: ':',
-  tpl: "<li data-value='${key}'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
+  tpl: "<li data-value=':${key}:'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
   data: emojis_list
 });
 ```
@@ -105,7 +105,7 @@ var emojis = ["smile", "iphone", "girl", "smiley", "heart", "kiss", "copyright",
 var names = ["Jacob", "Isabella", "Ethan", "Emma", "Michael", "Olivia", "Alexander", "Sophia", "William", "Ava", "Joshua", "Emily", "Daniel", "Madison", "Jayden", "Abigail", "Noah", "Chloe", "你好", "你你你"];
 
 var emojis_list = $.map(emojis, function(value, i) {
-  return {'id':i, 'key':value+":", 'name':value};
+  return {'id':i, 'name':value};
 });
 
 var issues = [
@@ -123,12 +123,12 @@ $(".container textarea")
   })
   .atwho({
     at: "#", 
-    tpl: '<li data-value="${name}">${name} <small>${content}</small></li>',
+    tpl: '<li data-value="#${name}">${name} <small>${content}</small></li>',
     data: issues
   })
   .atwho({
     at: ":", 
-    tpl: "<li data-value='${key}'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
+    tpl: "<li data-value=':${key}:'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
     data: emojis_list
   });
 ```
