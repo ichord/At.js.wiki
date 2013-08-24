@@ -1,18 +1,3 @@
-## init
-The default API to init this plugin.
-
-#### Parameter
-
-* **options** - [Object] - Settings for At.js
-
-#### Example
-
-```javascript
-$('.input').atwho({at: "@", data: []});
-// Or you can call it in this way:
-$('.input').atwho('init', {at: "@", data: []});
-```
-
 ## load
 You can invoke this method to load `data` when `data` is empty.  
 It wouldn't reload data if they are already exists.
@@ -39,4 +24,47 @@ Run it!
 $.getJSON(url, params, function(data) {
     $inputor.atwho('load',':', data).atwho('run');
 });
+```
+
+------
+
+# Just for contentEditable mode
+
+## getInsertedItems
+
+Will return datas which were from `data` setting.
+
+some `at` char is wrong name as a HTML `class` name.  
+so it will be batter to set an `alias` name.
+
+#### Parameter
+* **key** - [String] - the `at` char or it's `alias`
+
+#### Return
+* [Array] - plain objects that were inserted. 
+
+#### Example
+
+```javascript
+data = [{a:1},{a:2},{a:3}]
+$inputor = $('#inputor').atwho({at: ":", alias: "at-emojis", data: data});
+// suppose that we inserted the first two item. {a:1}, {a:2}
+items = $inputor.atwho('getInsertedItems', 'at-emojis');
+console.log(items);
+// items => [{a:1}, {b:2}]
+```
+
+## getInsertedIDs
+the same as `getInsertedItems` but return ids of items that were inserted.
+
+#### Parameter
+* **key** - [String] - the `at` char or it's `alias`
+
+#### Return
+* [Array] - IDs of items that were inserted. 
+
+#### Example
+
+```javascript
+ids = $inputor.atwho('getInsertedIDs', "at-mentions");
 ```
