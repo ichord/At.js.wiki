@@ -1,4 +1,4 @@
-### Docs
+### Basic Docs
 
 * [Base usage](https://github.com/ichord/At.js/wiki/Base-Document#base-usage)
 * [Settings](https://github.com/ichord/At.js/wiki/Base-Document#settings)
@@ -6,6 +6,11 @@
 * [Callbacks](https://github.com/ichord/At.js/wiki/Callbacks)
 * [Events](https://github.com/ichord/At.js/wiki/Events)
 * [APIs](https://github.com/ichord/At.js/wiki/APIs)
+
+### ContentEditable Mode
+
+* [Compatible with IE 7, 8](https://github.com/ichord/At.js/wiki/Compatible-with-IE-7,-8) `contentEditable`
+* [Why can't delete inserted item by "backspace" in Firefox](https://github.com/ichord/At.js/wiki/z---have-to-select-item-then-delete-it-in-firefox.(contenteditable)) `contentEditable`
 
 ### More examples
 
