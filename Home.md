@@ -20,4 +20,4 @@
 ### References
 
 * [Techniques being used](https://github.com/ichord/At.js/wiki/Techniques-being-used)
-* [js fiddle example: get caret position](http://jsfiddle.net/TjXEG/496/) this is from an stackoverflow answer, sorry i can't find the link. I remember the answer is from the author of (Rangy)[https://code.google.com/p/rangy], not sure.
+* [js fiddle example: get caret position](http://jsfiddle.net/TjXEG/496/) this is from an stackoverflow answer, sorry i can't find the link. I remember the answer is from the author of [Rangy](https://code.google.com/p/rangy), not sure.
