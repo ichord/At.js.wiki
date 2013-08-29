@@ -1,7 +1,7 @@
-PS. All block in this article like this `word` would be an option in  **[settings](https://github.com/ichord/At.js/wiki/Base-Document#settings)**
+PS. All blocks in this article like this `word` would be an option in  **[settings](https://github.com/ichord/At.js/wiki/Base-Document#settings)**
 
 Somebody want to insert the `at` into inputor(textarea/contentEditable), but somebody don't.  
-So, maybe I can just add an optional setting, But i think there is a batter way: using the `tpl`.
+So, maybe I can just add an optional setting, But i think there is a better way: using the `tpl`.
 
 First, After **v0.4.0**, At.js will not insert the `at` anymore. But the default `tpl` will do it instead!  
 So, If you have to customize `tpl` or `inserted_tpl` and want to insert the `at` as well, You have to do it yourself.
