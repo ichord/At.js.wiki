@@ -10,7 +10,7 @@
 ### ContentEditable Mode
 
 * [Compatible with IE 7, 8](https://github.com/ichord/At.js/wiki/Compatible-with-IE-7,-8) `contentEditable`
-* [Why can't delete inserted item by "backspace" in Firefox](https://github.com/ichord/At.js/wiki/z---have-to-select-item-then-delete-it-in-firefox.(contenteditable)) `contentEditable`
+* [Why can't delete inserted item by "backspace" in Firefox](Have to select item then delete it in firefox) `contentEditable`
 
 ### More examples
 
