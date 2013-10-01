@@ -14,3 +14,4 @@
 * [爱喵网](http://www.imior.com)
 * [Breeze](http://breeze.pm)
 * [好奇猫](http://haoqicat.com)
+* [Loomio](http://loomio.org)
