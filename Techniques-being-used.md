@@ -5,6 +5,6 @@
 
 [Document Object Model (DOM) Traversal and Range](http://msdn.microsoft.com/en-us/library/ie/hh772120.aspx)
 
-* [TextRnage](http://msdn.microsoft.com/en-us/library/ie/ms535872.aspx)
+* [TextRange](http://msdn.microsoft.com/en-us/library/ie/ms535872.aspx)
 * [selection](http://msdn.microsoft.com/en-us/library/ie/ms535869.aspx)
 * [createTextRange](http://msdn.microsoft.com/en-us/library/ie/ms536401.aspx/css)
