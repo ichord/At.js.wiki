@@ -6,6 +6,9 @@ All At.js events are normal jQuery events. You can bind them in the jQuery way:
   });
 ```
 
+If you have configured `alias` setting, the event name would be added a suffix.  
+Suppose your `alias` setting is **at-mentions**, so that the event name would be: **matched-at-mentions.atwho**
+
 ### matched.atwho
 Triggered after match a word.
 It would receive these arguments:
