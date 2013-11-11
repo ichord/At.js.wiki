@@ -91,7 +91,7 @@ var emojis_list = $.map(emojis, function(value, i) {
 //http://a248.e.akamai.net/assets.github.com/images/icons/emoji/8.png
 $(".container textarea").atwho({
   at: ':',
-  tpl: "<li data-value=':${key}:'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
+  tpl: "<li data-value=':${name}:'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
   data: emojis_list
 });
 ```
@@ -128,7 +128,7 @@ $(".container textarea")
   })
   .atwho({
     at: ":", 
-    tpl: "<li data-value=':${key}:'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
+    tpl: "<li data-value=':${name}:'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
     data: emojis_list
   });
 ```
