@@ -12,7 +12,7 @@ $('.atwho-inputor').atwho({
 
 ## Settings
 
-Here are default settings:
+Here are the default settings:
 
 ```javascript
 $('.atwho-inputor').atwho({
@@ -20,7 +20,7 @@ $('.atwho-inputor').atwho({
     at: void 0,
     /*
         alias name of `at`
-        it would be a id attribute of the popup view.
+        it would be an id attribute of the popup view.
     */
     alias: void 0,
     /*
@@ -30,18 +30,18 @@ $('.atwho-inputor').atwho({
      */
     data: null,
     /*
-         would eval it and assign value of the key contained by `${}`
+         would eval it and assign value of the key contained in `${}`
          key-value ( {'name': "one"} ) is an item in `data` Array.
     */
     tpl: "<li data-value='${atwho-at}${name}'>${name}</li>",
     /*
-         It's for `contenEditable` mode only. will be eval and insert in the inputor.
+         It's for `contentEditable` mode only. Will be evaluated and inserted in the inputor.
          `atwho-data-value` is the value of `data-value` of `li` element, and it is just some `default value hook`.
-         You change it into any thing you want.
+         You change it into anything you want.
     */
     insert_tpl: "<span>${atwho-data-value}</span>"
     /*
-        There are serval data processers can be override in here such as `filter`
+        There are several data processors that can be overriden here such as `filter`.
         we will cover it later.
     */
     callbacks: DEFAULT_CALLBACKS,
@@ -50,12 +50,12 @@ $('.atwho-inputor').atwho({
     */
     search_key: "name",
     /*
-        limit items to show in popup list.
+        limit number of items to show in popup list.
     */
     limit: 5,
     /*
-        setting the max length of the string after `at` would be matched
-        It will stop matching if the query string is lonager than `max_len`.
+        setting the max length of the string after `at` that would be matched
+        It will stop matching if the query string is longer than `max_len`.
     */
     max_len: 20,
     /*
@@ -70,18 +70,18 @@ $('.atwho-inputor').atwho({
 
 ### Custom Template
 
-You can customize what will show in popup's item , such as user’s avatar.
+You can customize what will be shown in popup's item , such as user’s avatar.
 
 A valid template should meet the following requirements:
 
-* It’s a `li` HTML element
-* It has the `data-value` attribute, whose value will be inserted into the inputor if the item is selected.
+* It should be a `li` HTML element
+* It should have the `data-value` attribute, whose value will be inserted into the inputor if the item is selected.
 
 ```html
 <li data-value='${atwho-at}${word}'>anything here</li>
 ```
 
-You put any HTML element into the template such as `img`. It just a HTML element.
+You can put any HTML element into the template such as `img`. Its just a HTML element.
 
 ```javascript
 var emojis = ["smile", "iphone", "girl", "smiley", "heart", "kiss", "copyright", "coffee"];
@@ -96,8 +96,8 @@ $(".container textarea").atwho({
 });
 ```
 
-### Register multiple `at` key
-At.js can listen to multiple `at` , every Keyword has its own settings.
+### Register multiple `at` keys
+At.js can listen to multiple `at` and every Keyword can have its own settings.
 
 ```javascript
 var emojis = ["smile", "iphone", "girl", "smiley", "heart", "kiss", "copyright", "coffee"];
@@ -150,7 +150,7 @@ When you set data as URL string, At.js will launch Ajax request to the server to
 If you want to support `unicode characters`, you can customize the Query matcher.
 
 The `matcher` callback look like this:  
-BTW: You should check `Callbacks` settings for [more details](https://github.com/ichord/At.js/wiki/Callbacks)
+BTW: You should check [`Callbacks` settings](https://github.com/ichord/At.js/wiki/Callbacks) for more details
 
 ```javascript
 $('#inputor').atwho({
@@ -168,4 +168,4 @@ $('#inputor').atwho({
     });
 ```
 
-You can read [issues 30](https://github.com/ichord/At.js/issues/30) for more details.
+You can read [issue #30](https://github.com/ichord/At.js/issues/30) for more details.
