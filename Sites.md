@@ -6,7 +6,7 @@
 * [Codinn](http://codinn.com)
 * [GitLab](https://github.com/gitlabhq/gitlabhq)
 * [OSChina.NET](http://www.oschina.net)
-* [Pragmatic.ly](https://pragmatic.ly)
+* [Fengche.co](https://fengche.co)
 * [TeamToy](http://teamtoy.net) - since reversion 904
 * [合拍网](http://hepaimusic.com)
 * [Kandan](https://github.com/kandanapp/kandan/)
