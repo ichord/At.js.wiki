@@ -26,6 +26,17 @@ $.getJSON(url, params, function(data) {
 });
 ```
 
+## destroy
+destroy it.
+
+#### Parameter
+*empty*
+
+#### Example
+
+```javascript
+$inputor.atwho('destroy');
+```
 ------
 
 # Just for contentEditable mode
