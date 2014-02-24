@@ -9,6 +9,8 @@ All At.js events are normal jQuery events. You can bind them in the jQuery way:
 If you have configured `alias` setting, the event name would be added a suffix.  
 Suppose your `alias` setting is **at-mentions**, so that the event name would be: **matched-at-mentions.atwho**
 
+And, all event's context is the `controller` object.
+
 ### matched.atwho
 Triggered after match a word.
 It would receive these arguments:
@@ -30,3 +32,8 @@ It would receive these arguments:
 
 * **event** -	*jQueryEvent*:	Just a jQuery Event.
 * **offset** - 	*Hash* :	 Offset after reposition.Used to .offset jQuery method, the structure looks like it: `{left:x, top: y}`
+
+### beforeDestroy.atwho
+
+Triggered before destroy plugin.
+There is no arguments for it.
