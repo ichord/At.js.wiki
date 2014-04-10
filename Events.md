@@ -37,3 +37,11 @@ It would receive these arguments:
 
 Triggered before destroy plugin.
 There is no arguments for it.
+
+### shown.atwho
+triggered after view shown
+* **event** -	*jQueryEvent* :	Just a jQuery Event.
+
+### hidden.atwho
+triggered after view hidden
+* **event** -	*jQueryEvent* :	Just a jQuery Event.
