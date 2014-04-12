@@ -63,6 +63,8 @@ $('.atwho-inputor').atwho({
     */
     start_with_space: yes
     display_timeout: 300
+    // highlight_first suggestion in popup menu
+    highlight_first: yes
 });
 ```
 
