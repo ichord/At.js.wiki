@@ -17,3 +17,4 @@
 * [好奇猫](http://haoqicat.com)
 * [Loomio](http://loomio.org)
 * [PilotApp](http://pilot.pm)
+* [靠谱鸟](http://www.kaopuniao.com)
