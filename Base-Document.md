@@ -65,6 +65,8 @@ $('.atwho-inputor').atwho({
     display_timeout: 300
     // highlight_first suggestion in popup menu
     highlight_first: yes
+    // delay time trigger At.js while typing. For example: delay: 400
+    delay: null
 });
 ```
 
