@@ -14,6 +14,8 @@
     }
 
     CKEDITOR.replace('ck').on('instanceReady', function(event) {
+      // Make sure the textarea's `contentEditable` property is set to `true`
+      this.document.getBody().$.contentEditable = true;
       $(this.document.getBody().$).atwho(at_config)
     });
 ```
