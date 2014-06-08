@@ -1,4 +1,4 @@
-## Base usage
+## Basic usage
 
 ```javascript
 $('.atwho-inputor').atwho({
