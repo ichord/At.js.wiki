@@ -1,6 +1,6 @@
 ### Basic Docs
 
-* [Base usage](https://github.com/ichord/At.js/wiki/Base-Document#base-usage)
+* [Basic usage](https://github.com/ichord/At.js/wiki/Base-Document#base-usage)
 * [Settings](https://github.com/ichord/At.js/wiki/Base-Document#settings)
 * [Examples](https://github.com/ichord/At.js/wiki/Base-Document#examples)
 * [Callbacks](https://github.com/ichord/At.js/wiki/Callbacks)
