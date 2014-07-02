@@ -18,6 +18,7 @@
 * [How to use remote_filter](https://github.com/ichord/At.js/wiki/How-to-use-remote_filter)
 * [Usage with CKEditor](https://github.com/ichord/At.js/wiki/usage-with-CKEditor)
 * [Usage with TinyMCE](https://github.com/ichord/At.js/wiki/usage-with-TinyMCE)
+* [Usage with Redactor.js](https://github.com/ichord/At.js/wiki/usage-with-Redactor.js-editor)
 
 ### References
 
