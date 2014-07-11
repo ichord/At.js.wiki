@@ -19,3 +19,29 @@
       $(this.document.getBody().$).atwho(at_config)
     });
 ```
+
+### Prevent adding a new line when pressing ENTER
+
+```
+var ckeditor = $('#yourSelector').ckeditor({...}).ckeditorGet();
+ckeditor.enableEnter = true; //Use this as a flag
+
+ckeditor.on('instanceReady',function(event) {
+    var at_config = {...};
+
+   this.document.getBody().$.contentEditable = true;
+    $(this.document.getBody().$).atwho(at_config);
+    $(this.document.getBody().$).on('shown.atwho', function(event){
+        ckeditor.enableEnter = false;
+    });
+    $(this.document.getBody().$).on('hidden.atwho', function(event){
+        ckeditor.enableEnter = true;
+    });
+});
+
+ckeditor.on( 'key', function( event ) {
+    if ( event.data.keyCode == 13 && !ckeditor.enableEnter ) {
+        event.cancel();
+    }
+});
+```
