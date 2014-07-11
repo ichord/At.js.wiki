@@ -22,7 +22,7 @@
 
 ### Prevent adding a new line when pressing ENTER
 
-```
+```javascript
 var ckeditor = $('#yourSelector').ckeditor({...}).ckeditorGet();
 ckeditor.enableEnter = true; //Use this as a flag
 
