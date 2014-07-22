@@ -35,7 +35,10 @@ ckeditor.on('instanceReady',function(event) {
         ckeditor.enableEnter = false;
     });
     $(this.document.getBody().$).on('hidden.atwho', function(event){
-        ckeditor.enableEnter = true;
+        setTimeout(function(){
+            //console.log("hide! setting to TRUE");
+            ckeditor.enableEnter = true;
+        },100); //Give it a small time so that the ENTER key only affects the popup and not the editor
     });
 });
 
