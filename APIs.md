@@ -40,12 +40,7 @@ $inputor.atwho('destroy');
 ------
 
 ## setIframe
-set iframe element that the text field belongs to.
-if some iframe editor remove connection (get contentWindow by text field itself) with text field
-for security resons. you may want use this api to tell At.js which iframe it's.
-
-**NOTE: You should call it after the first initialization of a text field.**  
-(It's bad.. sorry. I will plan on fixing it.)
+To set iframe element which the text field belongs to.
 
 #### Parameter
 * **iframe** - [DOM] - iframe element
@@ -53,6 +48,6 @@ for security resons. you may want use this api to tell At.js which iframe it's.
 #### Example
 
 ```javascript
-$textField.atwho({at: '@', data: ['Peter', 'Anne']})
 $textField.atwho('setIframe', iframe);
+$textField.atwho({at: '@', data: ['Peter', 'Anne']});
 ```
