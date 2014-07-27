@@ -39,7 +39,7 @@ $('.atwho-inputor').atwho({
          `atwho-data-value` is the value of `data-value` of `li` element, and it is just some `default value hook`.
          You change it into anything you want.
     */
-    insert_tpl: "<span>${atwho-data-value}</span>"
+    insert_tpl: "<span id='${id}'>${atwho-data-value}</span>"
     /*
         There are several data processors that can be overriden here such as `filter`.
         we will cover it later.
@@ -61,12 +61,16 @@ $('.atwho-inputor').atwho({
     /*
         if `yes`, At.js will match the query with a space before the `at`.
     */
-    start_with_space: yes
-    display_timeout: 300
+    start_with_space: true,
+    display_timeout: 300,
     // highlight_first suggestion in popup menu
-    highlight_first: yes
+    highlight_first: true
     // delay time trigger At.js while typing. For example: delay: 400
-    delay: null
+    delay: null,
+    // suffix for inserting string.
+    suffix: undefined,
+    // don't show dropdown view without `suffix`
+    hide_without_suffix: false
 });
 ```
 
