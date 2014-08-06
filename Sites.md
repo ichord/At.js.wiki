@@ -3,6 +3,7 @@
 * [Osmosis Work Agreements](https://www.getosmosis.com/)
 * [Python China](http://python-china.org)
 * [Ruby China](http://ruby-china.org)
+* [CNode](http://cnodejs.org/)
 * [Codinn](http://codinn.com)
 * [GitLab](https://github.com/gitlabhq/gitlabhq)
 * [OSChina.NET](http://www.oschina.net)
