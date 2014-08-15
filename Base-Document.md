@@ -38,6 +38,7 @@ $('.atwho-inputor').atwho({
          It's for `contentEditable` mode only. Will be evaluated and inserted in the inputor.
          `atwho-data-value` is the value of `data-value` of `li` element, and it is just some `default value hook`.
          You change it into anything you want.
+         NOTE: just for contentEditable
     */
     insert_tpl: "<span id='${id}'>${atwho-data-value}</span>"
     /*
