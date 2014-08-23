@@ -1,7 +1,7 @@
 ### download your ckeditor package
 
 ```html
-<script type="text/javascript" src="ckeditor/ckeditor.js"></script>
+<script src="http://cdn.ckeditor.com/4.4.4/basic/ckeditor.js"></script>
 ```
 
 ### configure
@@ -13,10 +13,12 @@
       tpl: "<li data-value='@${name}'>${name} <small>${email}</small></li>"
     }
 
-    CKEDITOR.replace('ck').on('instanceReady', function(event) {
+    CKEDITOR.replace('editor').on('instanceReady', function(event) {
       // Make sure the textarea's `contentEditable` property is set to `true`
       this.document.getBody().$.contentEditable = true;
-      $(this.document.getBody().$).atwho(at_config)
+      $(this.document.getBody().$)
+        .atwho('setIframe', this.window.getFrame().$)
+        .atwho(at_config)
     });
 ```
 
