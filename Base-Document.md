@@ -40,7 +40,7 @@ $('.atwho-inputor').atwho({
          You change it into anything you want.
          NOTE: just for contentEditable
     */
-    insert_tpl: "<span id='${id}'>${atwho-data-value}</span>"
+    insert_tpl: "<span id='${id}'>${atwho-data-value}</span>",
     /*
         There are several data processors that can be overriden here such as `filter`.
         we will cover it later.
@@ -60,12 +60,12 @@ $('.atwho-inputor').atwho({
     */
     max_len: 20,
     /*
-        if `yes`, At.js will match the query with a space before the `at`.
+        if `yes`, At.js will match the query with a spaaace before the `at`.
     */
     start_with_space: true,
     display_timeout: 300,
     // highlight_first suggestion in popup menu
-    highlight_first: true
+    highlight_first: true,
     // delay time trigger At.js while typing. For example: delay: 400
     delay: null,
     // suffix for inserting string.
