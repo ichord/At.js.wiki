@@ -22,8 +22,9 @@ It would receive these arguments:
 ### inserted.atwho
 Triggered after user choose a popup item in any way.
 It would receive these arguments:
-* **$li** -	*jQuery Object* :	List Item which have been chosen
+
 * **event** -	*jQueryEvent* :	the real event object.
+* **$li** -	*jQuery Object* :	List Item which have been chosen
 
 ### reposition.atwho
 
