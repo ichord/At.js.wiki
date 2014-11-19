@@ -10,6 +10,7 @@
 * [Fengche.co](https://fengche.co)
 * [TeamToy](http://teamtoy.net) - since reversion 904
 * [合拍网](http://hepaimusic.com)
+* [quantomipiaci.it](http://www.quantomipiaci.it) - social network
 * [Kandan](https://github.com/kandanapp/kandan/)
 * [下厨房](http://www.xiachufang.com)
 * [Kindling for Campfire](https://chrome.google.com/webstore/detail/kindling-for-campfire/abnakpmgckdkcpgbcejajjbllagggcif)
