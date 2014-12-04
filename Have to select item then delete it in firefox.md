@@ -1,6 +1,6 @@
-You will not be able to delete inserted items in Firefox inside a `contenteditable` element using `backspace`.
+You will not be able to delete inserted items in Firefox inside a `contenteditable` element using *backspace*.
 
-Almost all browsers (including IE > 7) can delete the inserted items using the `backspace` key, but not Firefox.
+Almost all browsers (including IE > 7) can delete the inserted items using the *backspace* key, but not Firefox.
 
 This is an open bug on Mozilla's bug tracker:
 
