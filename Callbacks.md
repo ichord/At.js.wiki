@@ -1,4 +1,4 @@
-```
+```coffeescript
 # Functions set for handling and rendering the data.
 # Others developers can override these methods to tweak At.js such as matcher.
 # We can override them in `callbacks` settings.
