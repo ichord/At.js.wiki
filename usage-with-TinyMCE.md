@@ -13,6 +13,8 @@ tinyMCE.onAddEditor.add(function(mgr, ed) {
 
 ### for TinyMCE 4
 
+Live Demo: https://github.com/ichord/At.js/blob/master/examples/tinyMCE.html
+
 ```javascript
     tinymce.init({
       selector: "#mce",
