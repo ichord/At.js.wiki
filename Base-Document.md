@@ -33,14 +33,13 @@ $('.atwho-inputor').atwho({
          would eval it and assign value of the key contained in `${}`
          key-value ( {'name': "one"} ) is an item in `data` Array.
     */
-    tpl: "<li data-value='${atwho-at}${name}'>${name}</li>",
+    displayTpl: "<li>${name}</li>",
     /*
-         It's for `contentEditable` mode only. Will be evaluated and inserted in the inputor.
-         `atwho-data-value` is the value of `data-value` of `li` element, and it is just some `default value hook`.
+         It will be evaluated and inserted in the inputor.
+         `atwho-at` is the `at` for runtime by default.
          You change it into anything you want.
-         NOTE: just for contentEditable
     */
-    insert_tpl: "<span id='${id}'>${atwho-data-value}</span>",
+    insertTpl: "${atwho-at}${name}",
     /*
         There are several data processors that can be overriden here such as `filter`.
         we will cover it later.
@@ -49,7 +48,7 @@ $('.atwho-inputor').atwho({
     /*
         would matching item by test against the value of this `search_key` with query string.
     */
-    search_key: "name",
+    searchKey: "name",
     /*
         limit number of items to show in popup list.
     */
@@ -58,20 +57,20 @@ $('.atwho-inputor').atwho({
         setting the max length of the string after `at` that would be matched
         It will stop matching if the query string is longer than `max_len`.
     */
-    max_len: 20,
+    maxLen: 20,
     /*
         if `yes`, At.js will match the query with a spaaace before the `at`.
     */
-    start_with_space: true,
-    display_timeout: 300,
+    startWithSpace: true,
+    displayTimeout: 300,
     // highlight_first suggestion in popup menu
-    highlight_first: true,
+    highlightFirst: true,
     // delay time trigger At.js while typing. For example: delay: 400
     delay: null,
     // suffix for inserting string.
     suffix: undefined,
     // don't show dropdown view without `suffix`
-    hide_without_suffix: false
+    hideWithoutSuffix: false
 });
 ```
 
@@ -83,25 +82,25 @@ You can customize what will be shown in popup's item , such as user’s avatar.
 
 A valid template should meet the following requirements:
 
-* It should be a `li` HTML element
-* It should have the `data-value` attribute, whose value will be inserted into the inputor if the item is selected.
+* It should be a `li` HTML element.
 
 ```html
-<li data-value='${atwho-at}${word}'>anything here</li>
+<li>anything here</li>
 ```
 
 You can put any HTML element into the template such as `img`. Its just a HTML element.
 
 ```javascript
 var emojis = ["smile", "iphone", "girl", "smiley", "heart", "kiss", "copyright", "coffee"];
-var emojis_list = $.map(emojis, function(value, i) {
+var emojisList = $.map(emojis, function(value, i) {
   return {'id':i, 'name':value};
 });
 //http://a248.e.akamai.net/assets.github.com/images/icons/emoji/8.png
 $(".container textarea").atwho({
   at: ':',
-  tpl: "<li data-value=':${name}:'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
-  data: emojis_list
+  displayTpl: "<li><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
+  insertTpl: ":${name}:",
+  data: emojisList
 });
 ```
 
@@ -132,13 +131,14 @@ $(".container textarea")
   })
   .atwho({
     at: "#", 
-    tpl: '<li data-value="#${name}">${name} <small>${content}</small></li>',
+    displayTpl: '<li>${name} <small>${content}</small></li>',
     data: issues
   })
   .atwho({
     at: ":", 
-    tpl: "<li data-value=':${name}:'><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
-    data: emojis_list
+    dispayTpl: "<li><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
+    insertTpl: ':${name}:',
+    data: emojisList
   });
 ```
 
