@@ -54,7 +54,7 @@ $textField.atwho({at: '@', data: ['Peter', 'Anne']});
 
 ## isSelecting
 Check if the dropdown menu is showing, which means there is a suggestions for you.
-Examine the example in `examples/tinyMCE.html` to see how to use it.
+Examine the example in [`examples/tinyMCE.html`](../../blob/master/examples/tinyMCE.html) to see how to use it.
 
 #### Parameter
 *empty*
