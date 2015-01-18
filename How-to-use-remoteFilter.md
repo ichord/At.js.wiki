@@ -1,6 +1,6 @@
 ### Normal Usage
 
-If `remote_filter` be set as a function, At.js will invoke it **if local filter can not find any data**
+If `remoteFilter` be set as a function, At.js will invoke it **if local filter can not find any data**
 so, At.js will always invoke `remote_filter` with `matched string` and then you can use it to fetch data from
 server by the `matched string`:
 
@@ -13,7 +13,7 @@ $('#inputor').atwho({
      @param query [String] matched query
      @param callback [Function] callback to render page.
     */
-    remote_filter: function(query, callback) {
+    remoteFilter: function(query, callback) {
       $.getJSON("/users.json", {q: query}, function(data) {
         callback(data.usernames)
       });
@@ -31,7 +31,7 @@ Here is an example how I implement caching with this plugin. Hope its useful for
     searchmentions = $('textarea').atwho({
         at: "@",
         callbacks: {
-                remote_filter: function (query, render_view) {
+                remoteFilter: function (query, render_view) {
                     var thisVal = query,
                     self = $(this);
                     if( !self.data('active') && thisVal.length >= 2 ){
