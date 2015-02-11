@@ -1,4 +1,4 @@
-### Sites that are using At.js
+### Products that are using At.js
 
 * [Bonusly](https://bonus.ly)
 * [Osmosis Work Agreements](https://www.getosmosis.com/)
