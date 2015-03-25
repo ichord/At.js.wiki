@@ -69,3 +69,16 @@ true | false
 $inputor.atwho('isSelecting');
 ```
 
+## hide
+hide the view
+
+#### Parameter
+*empty*
+
+
+#### Example
+
+```javascript
+$inputor.atwho('hide');
+```
+
