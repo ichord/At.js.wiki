@@ -23,8 +23,9 @@ It would receive these arguments:
 Triggered after user choose a popup item in any way.
 It would receive these arguments:
 
-* **event** -	*jQueryEvent* :	the real event object.
+* **atwho event** -	*jQueryEvent* :	Just a jQuery Event.
 * **$li** -	*jQuery Object* :	List Item which have been chosen
+* **browser event** - *jQueryEvent* : real browser event
 
 ### reposition.atwho
 
