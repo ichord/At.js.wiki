@@ -112,7 +112,7 @@ var emojis = ["smile", "iphone", "girl", "smiley", "heart", "kiss", "copyright",
 
 var names = ["Jacob", "Isabella", "Ethan", "Emma", "Michael", "Olivia", "Alexander", "Sophia", "William", "Ava", "Joshua", "Emily", "Daniel", "Madison", "Jayden", "Abigail", "Noah", "Chloe", "你好", "你你你"];
 
-var emojis_list = $.map(emojis, function(value, i) {
+var emojisList = $.map(emojis, function(value, i) {
   return {'id':i, 'name':value};
 });
 
