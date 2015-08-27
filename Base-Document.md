@@ -32,6 +32,7 @@ $('.atwho-inputor').atwho({
     /*
          would eval it and assign value of the key contained in `${}`
          key-value ( {'name': "one"} ) is an item in `data` Array.
+         Alternatively, this can be a function accepting one data item as a parameter.
     */
     displayTpl: "<li>${name}</li>",
     /*
