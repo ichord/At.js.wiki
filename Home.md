@@ -15,7 +15,7 @@
 ### More examples
 
 * [Insert the `at` or not.](https://github.com/ichord/At.js/wiki/Insert-the-%60at%60-or-not.)
-* [How to use remote_filter](https://github.com/ichord/At.js/wiki/How-to-use-remote_filter)
+* [How to use remoteFilter](https://github.com/ichord/At.js/wiki/How-to-use-remoteFilter)
 * [Usage with CKEditor](https://github.com/ichord/At.js/wiki/usage-with-CKEditor)
 * [Usage with TinyMCE](https://github.com/ichord/At.js/wiki/usage-with-TinyMCE)
 * [Usage with Redactor.js](https://github.com/ichord/At.js/wiki/usage-with-Redactor.js-editor)
