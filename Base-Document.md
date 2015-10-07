@@ -71,7 +71,10 @@ $('.atwho-inputor').atwho({
     // suffix for inserting string.
     suffix: undefined,
     // don't show dropdown view without `suffix`
-    hideWithoutSuffix: false
+    hideWithoutSuffix: false,
+    // Add attribute to the inserted element for contenteditable mode
+    // check out the issue: https://github.com/ichord/At.js/issues/253#issuecomment-75694945
+    editableAtwhoQueryAttrs: {}
 });
 ```
 
