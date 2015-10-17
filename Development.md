@@ -1,3 +1,5 @@
+*Note: this was converted from Chinese using Google translate, so the wording can be improved. If you prefer Chinese, see the revision history.*
+
 ##Preface
 
 This document will introduce achieve At.js some details and points. 
