@@ -76,6 +76,8 @@ DEFAULT_CALLBACKS =
   #
   # @param value [String] content to insert
   # @param $li [jQuery Object] the chosen item
+  #
+  # @return [String] altered content to insert.
   beforeInsert: (value, $li) ->
 
   # You can adjust the menu's offset here.
