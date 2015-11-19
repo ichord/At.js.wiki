@@ -39,4 +39,4 @@ $('#editor')
 ```
 
 ### Live example
-Live demo: https://www.froala.com/wysiwyg-editor/docs/examples/at-js
+Live demo: https://www.froala.com/wysiwyg-editor/docs/examples/at-js.
