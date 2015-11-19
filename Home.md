@@ -17,8 +17,9 @@
 * [Insert the `at` or not.](https://github.com/ichord/At.js/wiki/Insert-the-%60at%60-or-not.)
 * [How to use remoteFilter](https://github.com/ichord/At.js/wiki/How-to-use-remoteFilter)
 * [Usage with CKEditor](https://github.com/ichord/At.js/wiki/usage-with-CKEditor)
-* [Usage with TinyMCE](https://github.com/ichord/At.js/wiki/usage-with-TinyMCE)
+* [Usage with Froala WYSIWYG HTML Editor](https://github.com/ichord/At.js/wiki/Usage-with-Froala-WYSIWYG-HTML-Editor)
 * [Usage with Redactor.js](https://github.com/ichord/At.js/wiki/usage-with-Redactor.js-editor)
+* [Usage with TinyMCE](https://github.com/ichord/At.js/wiki/usage-with-TinyMCE)
 
 ### References
 
