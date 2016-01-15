@@ -140,7 +140,7 @@ $(".container textarea")
   })
   .atwho({
     at: ":", 
-    dispayTpl: "<li><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
+    displayTpl: "<li><img src='http://a248.e.akamai.net/assets.github.com/images/icons/emoji/${name}.png' height='20' width='20'/> ${name} </li>",
     insertTpl: ':${name}:',
     data: emojisList
   });
