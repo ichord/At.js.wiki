@@ -63,6 +63,7 @@ $('.atwho-inputor').atwho({
         if `yes`, At.js will match the query with a spaaace before the `at`.
     */
     startWithSpace: true,
+    // time in ms to persist the popup menu for after blurring from the invoking text field
     displayTimeout: 300,
     // highlight_first suggestion in popup menu
     highlightFirst: true,
