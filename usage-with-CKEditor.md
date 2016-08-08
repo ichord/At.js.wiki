@@ -17,9 +17,6 @@ var at_config = {
 CKEDITOR.on('instanceReady', function(event) {
 		
 	var editor = event.editor;
-	
-	// Make sure the textarea's `contentEditable` property is set to `true`
-	editor.document.getBody().$.contentEditable = true;
 		
 	// Switching from and to source mode
 	editor.on('mode', function(e) {
