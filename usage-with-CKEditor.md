@@ -1,25 +1,54 @@
-### download your ckeditor package
+### Download your CKEditor package
 
 ```html
 <script src="http://cdn.ckeditor.com/4.4.4/basic/ckeditor.js"></script>
 ```
 
-### configure
+### Configure
 
 ```javascript
-    var at_config = {
-      at: "@",
-      data: names,
-      tpl: "<li data-value='@${name}'>${name} <small>${email}</small></li>"
-    }
+var at_config = {
+	at: "@",
+	data: names,
+	tpl: "<li data-value='@${name}'>${name} <small>${email}</small></li>"
+}
 
-    CKEDITOR.replace('editor').on('instanceReady', function(event) {
-      // Make sure the textarea's `contentEditable` property is set to `true`
-      this.document.getBody().$.contentEditable = true;
-      $(this.document.getBody().$)
-        .atwho('setIframe', this.window.getFrame().$)
-        .atwho(at_config)
-    });
+// Bind to every CKEditor instance that'll load in the future
+CKEDITOR.on('instanceReady', function(event) {
+		
+	var editor = event.editor;
+	
+	// Make sure the textarea's `contentEditable` property is set to `true`
+	editor.document.getBody().$.contentEditable = true;
+		
+	// Switching from and to source mode
+	editor.on('mode', function(e) {
+		load_atwho(this);
+	});
+	
+	// First load
+	load_atwho(editor);
+		
+});
+
+function load_atwho(editor, at_config) {
+	
+	// WYSIWYG mode when switching from source mode
+	if (editor.mode != 'source') {
+
+    	editor.document.getBody().$.contentEditable = true;
+    	
+		$(editor.document.getBody().$)
+			.atwho('setIframe', editor.window.getFrame().$)
+			.atwho(at_config);
+			
+	}
+	// Source mode when switching from WYSIWYG
+	else {
+		$(editor.container.$).find(".cke_source").atwho(at_config);
+	}
+	
+}
 ```
 
 ### Prevent adding a new line when pressing ENTER
