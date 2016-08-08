@@ -23,11 +23,11 @@ CKEDITOR.on('instanceReady', function(event) {
 		
 	// Switching from and to source mode
 	editor.on('mode', function(e) {
-		load_atwho(this);
+		load_atwho(this, at_config);
 	});
 	
 	// First load
-	load_atwho(editor);
+	load_atwho(editor, at_config);
 		
 });
 
