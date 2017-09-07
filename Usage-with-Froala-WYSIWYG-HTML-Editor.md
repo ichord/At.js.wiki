@@ -27,9 +27,13 @@ var config = {
 $('#editor')
   .on('froalaEditor.initialized', function (e, editor) {
     // Add At.JS
-    editor.$el.atwho(config);
+    editor.$el
+      .atwho(config)
+      .on('inserted.atwho', function () {
+        editor.$el.find('.atwho-inserted').removeAttr('contenteditable');
+      })
 
-  	editor.events.on('keydown', function (e) {
+    editor.events.on('keydown', function (e) {
       if (e.which == $.FroalaEditor.KEYCODE.ENTER && editor.$el.atwho('isSelecting')) {
         return false;
       }
