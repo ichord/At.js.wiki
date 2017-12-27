@@ -62,6 +62,8 @@ DEFAULT_CALLBACKS =
   #
   # @param tpl [String] The template string.
   # @param map [Hash] Data map to eval.
+  #
+  # @return [String] the composed display data
   tplEval: (tpl, map) ->
 
   # Highlight the `matched query` string.
