@@ -25,7 +25,7 @@ DEFAULT_CALLBACKS =
   # @param subtext [String] Text from start to current caret position.
   #
   # @return [String | null] Matched result.
-  matcher: (flag, subtext, should_startWithSpace) ->
+  matcher: (flag, subtext, should_startWithSpace, acceptSpaceBar) ->
 
   # ---------------------
 
