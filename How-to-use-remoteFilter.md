@@ -1,6 +1,6 @@
 ### Normal Usage
 
-If `remoteFilter` be set as a function, At.js will invoke it **if local filter can not find any data**
+If `remoteFilter` is set as a function, At.js will invoke it **if local filter can not find any data**
 so, At.js will always invoke `remoteFilter` with `matched string` and then you can use it to fetch data from
 server by the `matched string`:
 
